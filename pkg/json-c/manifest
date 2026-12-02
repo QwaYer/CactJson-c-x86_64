@@ -1,0 +1,4 @@
+name: json-c
+version: 0.18
+arch: x86_64
+description: JSON implementation in C (CactOS port), for sway
